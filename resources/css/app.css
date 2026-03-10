@@ -1,0 +1,81 @@
+/* Animasi Like */
+.like-animate {
+  animation: like-pop 0.4s cubic-bezier(.36,1.25,.6,1) forwards;
+}
+@keyframes like-pop {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.5); }
+  100% { transform: scale(1); }
+}
+
+/* Efek zoom pada modal foto */
+#modalZoomImg.zoom-in {
+  animation: zoomInModal 0.4s cubic-bezier(.36,1.25,.6,1);
+}
+@keyframes zoomInModal {
+  0% { transform: scale(0.8); opacity: 0.5; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+/* ADMIN DASHBOARD IMPROVEMENTS */
+.admin-dashboard-title {
+  font-size: 2.2rem;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  color: #3a3a5a;
+  margin-bottom: 2rem;
+  font-family: 'Segoe UI', 'Nunito', Arial, sans-serif;
+}
+.admin-card {
+  border-radius: 1.25rem;
+  box-shadow: 0 4px 24px 0 rgba(44,62,80,0.10);
+  border: none;
+  background: #fff;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+.admin-card:hover {
+  box-shadow: 0 8px 32px 0 rgba(44,62,80,0.18);
+  transform: translateY(-2px) scale(1.01);
+}
+.admin-card .card-body {
+  padding: 2rem 1.5rem;
+}
+.admin-photo-img {
+  border-radius: 1rem;
+  box-shadow: 0 2px 12px 0 rgba(44,62,80,0.10);
+  object-fit: cover;
+  height: 160px;
+  width: 100%;
+  border: 2px solid #e3e9f7;
+}
+.admin-photo-title {
+  font-weight: 700;
+  color: #4a4a6a;
+  margin-bottom: 0.5rem;
+  font-family: 'Segoe UI', 'Nunito', Arial, sans-serif;
+}
+.admin-photo-actions .btn {
+  margin-right: 0.5rem;
+  border-radius: 0.5rem;
+}
+.admin-list-group-item {
+  background: #f4f7fb;
+  border: none;
+  border-radius: 0.5rem;
+  margin-bottom: 0.25rem;
+  font-family: 'Segoe UI', 'Nunito', Arial, sans-serif;
+}
+.card h6, .card h5, .card h3 {
+  color: #3a3a5a;
+  font-family: 'Segoe UI', 'Nunito', Arial, sans-serif;
+}
+.btn-primary, .btn-info, .btn-secondary {
+  border-radius: 0.5rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* Tambahan style untuk dashboard admin yang lebih santai dan elegan */
+body {
+  background: linear-gradient(120deg, #f8fafc 0%, #e3e9f7 100%);
+}
